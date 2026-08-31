@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #fff8e8;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wheat-graphic path {
+  stroke: #7f6429;
+}
+
+svg .grain {
+  transition:
+    fill 140ms ease,
+    opacity 140ms ease,
+    filter 140ms ease;
+}
+
+svg .grain:hover,
+svg .grain:focus {
+  opacity: 0.82;
+  filter: drop-shadow(0 0 4px rgba(22, 20, 17, 0.28));
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
